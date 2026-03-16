@@ -1,0 +1,121 @@
+{
+  "orders": [
+    {
+      "id": "00001",
+      "instrument": "PETR4",
+      "side": "Compra",
+      "price": 38.50,
+      "qty": 500,
+      "remaining": 500,
+      "status": "Aberta",
+      "createdAt": "2024-06-10T09:00:00.000Z",
+      "updatedAt": "2024-06-10T09:00:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T09:00:00.000Z", "event": "Ordem criada", "status": "Aberta" }
+      ]
+    },
+    {
+      "id": "00002",
+      "instrument": "PETR4",
+      "side": "Venda",
+      "price": 38.50,
+      "qty": 300,
+      "remaining": 0,
+      "status": "Executada",
+      "createdAt": "2024-06-10T09:05:00.000Z",
+      "updatedAt": "2024-06-10T09:05:30.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T09:05:00.000Z", "event": "Ordem criada", "status": "Aberta" },
+        { "timestamp": "2024-06-10T09:05:30.000Z", "event": "Ordem totalmente executada — 300 unidades a R$ 38.50", "status": "Executada" }
+      ]
+    },
+    {
+      "id": "00003",
+      "instrument": "VALE3",
+      "side": "Compra",
+      "price": 72.10,
+      "qty": 1000,
+      "remaining": 600,
+      "status": "Parcial",
+      "createdAt": "2024-06-10T09:10:00.000Z",
+      "updatedAt": "2024-06-10T09:15:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T09:10:00.000Z", "event": "Ordem criada", "status": "Aberta" },
+        { "timestamp": "2024-06-10T09:15:00.000Z", "event": "Execução parcial — 400 unidades a R$ 72.10", "status": "Parcial" }
+      ]
+    },
+    {
+      "id": "00004",
+      "instrument": "ITUB4",
+      "side": "Venda",
+      "price": 33.80,
+      "qty": 200,
+      "remaining": 0,
+      "status": "Cancelada",
+      "createdAt": "2024-06-10T08:30:00.000Z",
+      "updatedAt": "2024-06-10T08:45:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T08:30:00.000Z", "event": "Ordem criada", "status": "Aberta" },
+        { "timestamp": "2024-06-10T08:45:00.000Z", "event": "Ordem cancelada pelo usuário", "status": "Cancelada" }
+      ]
+    },
+    {
+      "id": "00005",
+      "instrument": "WEGE3",
+      "side": "Compra",
+      "price": 45.20,
+      "qty": 800,
+      "remaining": 800,
+      "status": "Aberta",
+      "createdAt": "2024-06-10T10:00:00.000Z",
+      "updatedAt": "2024-06-10T10:00:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T10:00:00.000Z", "event": "Ordem criada", "status": "Aberta" }
+      ]
+    },
+    {
+      "id": "00006",
+      "instrument": "ABEV3",
+      "side": "Venda",
+      "price": 14.90,
+      "qty": 2000,
+      "remaining": 1200,
+      "status": "Parcial",
+      "createdAt": "2024-06-10T10:30:00.000Z",
+      "updatedAt": "2024-06-10T11:00:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T10:30:00.000Z", "event": "Ordem criada", "status": "Aberta" },
+        { "timestamp": "2024-06-10T11:00:00.000Z", "event": "Execução parcial — 800 unidades a R$ 14.90", "status": "Parcial" }
+      ]
+    },
+    {
+      "id": "00007",
+      "instrument": "MGLU3",
+      "side": "Compra",
+      "price": 9.75,
+      "qty": 5000,
+      "remaining": 5000,
+      "status": "Aberta",
+      "createdAt": "2024-06-10T11:15:00.000Z",
+      "updatedAt": "2024-06-10T11:15:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T11:15:00.000Z", "event": "Ordem criada", "status": "Aberta" }
+      ]
+    },
+    {
+      "id": "00008",
+      "instrument": "BBDC4",
+      "side": "Venda",
+      "price": 15.40,
+      "qty": 700,
+      "remaining": 0,
+      "status": "Executada",
+      "createdAt": "2024-06-10T08:00:00.000Z",
+      "updatedAt": "2024-06-10T08:20:00.000Z",
+      "history": [
+        { "timestamp": "2024-06-10T08:00:00.000Z", "event": "Ordem criada", "status": "Aberta" },
+        { "timestamp": "2024-06-10T08:20:00.000Z", "event": "Ordem totalmente executada — 700 unidades a R$ 15.40", "status": "Executada" }
+      ]
+    }
+  ]
+}
